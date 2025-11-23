@@ -1,0 +1,53 @@
+/* Gorilla Theme - Color Palette & Typography */
+
+:root {
+  /* Primary Colors */
+  --gorilla-brown: #8B4513;        /* Saddle brown */
+  --jungle-green: #556B2F;         /* Dark olive green */
+  --dark-slate: #2F4F4F;           /* Dark slate gray */
+
+  /* Accent Colors */
+  --banana-yellow: #FFD700;        /* Gold */
+  --leaf-green: #3CB371;           /* Medium sea green */
+  --sky-blue: #87CEEB;             /* Sky blue (background) */
+
+  /* UI Colors */
+  --text-dark: #2C1810;            /* Almost black */
+  --text-light: #F5F5DC;           /* Beige */
+  --error-red: #DC143C;            /* Crimson */
+  --success-green: #32CD32;        /* Lime green */
+
+  /* Typography */
+  --font-primary: 'Baloo 2', 'Comic Sans MS', cursive, system-ui, -apple-system;
+  --font-mono: 'Courier New', monospace;
+
+  /* Font Sizes */
+  --text-xs: 0.75rem;    /* 12px */
+  --text-sm: 0.875rem;   /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg: 1.25rem;    /* 20px */
+  --text-xl: 1.5rem;     /* 24px */
+  --text-2xl: 2rem;      /* 32px */
+  --text-3xl: 3rem;      /* 48px */
+
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: 600ms cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Dark mode support (optional) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text-dark: #F5F5DC;
+    --text-light: #2C1810;
+  }
+}

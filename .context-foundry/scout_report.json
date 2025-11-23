@@ -1,0 +1,194 @@
+{
+  "sessionId": "gorilla-themed",
+  "phase": "Scout",
+  "date": "2025-11-23T19:55:05Z",
+  "executiveSummary": "This is a greenfield project with a gorilla theme. Given the minimal context ('Build project'), this appears to be an exploratory build where requirements need clarification. The project name 'gorilla-themed' suggests a creative application, potentially a web game, interactive experience, educational app, or themed website. Without specific requirements, this scout report provides a general-purpose foundation with recommendations for common gorilla-themed project types and flags key architectural decisions that need clarification before proceeding to the Architect phase.",
+  "criticalQuestions": [
+    {
+      "question": "What is being built?",
+      "options": [
+        "Web game (e.g., gorilla platformer, jungle adventure)",
+        "Educational app (gorilla facts, conservation awareness)",
+        "Interactive website (zoo exhibit, wildlife sanctuary)",
+        "Creative tool (gorilla avatar generator, themed productivity app)",
+        "Other (specify)"
+      ]
+    },
+    {
+      "question": "Platform Target?",
+      "options": [
+        "Browser-based (HTML5/JavaScript)",
+        "Desktop application",
+        "Mobile app (iOS/Android)",
+        "Server-side application/API"
+      ]
+    },
+    {
+      "question": "Core Features?",
+      "options": [
+        "Interactive gameplay mechanics?",
+        "Data visualization or information display?",
+        "User authentication and profiles?",
+        "Real-time interactions?",
+        "Content management?"
+      ]
+    }
+  ],
+  "pastLearnings": [
+    {
+      "learning": "cors-es6-modules",
+      "status": "\u2705",
+      "description": "If this becomes a browser-based app with ES6 modules, dev server will be included from the start"
+    },
+    {
+      "learning": "x-frame-options-iframe-blocking",
+      "status": "\u2705",
+      "description": "If iframe embedding is needed, proxy pattern will be designed proactively"
+    },
+    {
+      "learning": "aws-lambda-inline-handler-mismatch",
+      "status": "\u2705",
+      "description": "If AWS Lambda is used, handler naming will follow correct conventions"
+    },
+    {
+      "learning": "api-gateway-path-routing-precedence",
+      "status": "\u26a0\ufe0f",
+      "description": "If REST API is built, routing logic will check exact matches before patterns"
+    }
+  ],
+  "assumedRequirements": {
+    "visualTheme": "Gorilla/jungle/wildlife aesthetic",
+    "userExperience": "Engaging, potentially playful or educational",
+    "accessibility": "Modern browser support, responsive design",
+    "deployment": "Likely GitHub Pages or cloud hosting",
+    "timeline": "Quick iteration, minimal initial scope"
+  },
+  "technologyStack": {
+    "optionA": {
+      "description": "Browser-Based Interactive App (Most Likely)",
+      "frontend": "HTML5 + Vanilla JavaScript/TypeScript OR React/Vite",
+      "graphics": "Canvas API or SVG for custom visuals OR CSS animations",
+      "developmentServer": "Vite OR http-server",
+      "testing": "Vitest (if Vite) OR Jest + Playwright (for browser interactions)"
+    },
+    "optionB": {
+      "description": "Full-Stack Web Application",
+      "backend": "Node.js + Express OR Python + FastAPI",
+      "frontend": "React + Vite OR Next.js",
+      "database": "PostgreSQL (if persistent data) OR JSON files (if simple data)"
+    },
+    "optionC": {
+      "description": "Simple Static Website",
+      "stack": "HTML + CSS + Vanilla JS",
+      "hosting": "GitHub Pages"
+    },
+    "recommendation": "Start with Option A (browser-based interactive app) unless requirements indicate otherwise."
+  },
+  "criticalArchitectureRecommendations": [
+    "Start Simple, Iterate Fast: Begin with minimal viable product (MVP), Gorilla-themed visual identity (colors, icons, fonts), One core feature working end-to-end, Deploy early, test with real users.",
+    "CORS Prevention (if browser-based with modules): Include dev server from the start, Configure `npm run dev` script with auto-open, Document: 'Run `npm run dev`, do NOT open index.html directly'.",
+    "Asset Management: Organize gorilla-themed assets: `/assets/images/`, `/assets/sounds/`, Consider open-source gorilla sprites/illustrations (licensing check), Optimize images (WebP format, lazy loading).",
+    "GitHub Deployment Ready: Initialize Git repository immediately, Configure GitHub Pages deployment (if static), CI/CD pipeline for automated testing (if complex app)."
+  ],
+  "mainChallenges": [
+    {
+      "challenge": "Unclear requirements and scope",
+      "mitigation": "Start with minimal MVP, create feedback loop, iterate based on user input. Architect phase will need explicit feature list."
+    },
+    {
+      "challenge": "Thematic consistency (gorilla theme)",
+      "mitigation": "Establish visual style guide early. Use consistent color palette (earth tones, greens, browns), typography, and iconography. Consider open-source design systems."
+    },
+    {
+      "challenge": "Browser compatibility (if web-based)",
+      "mitigation": "Target modern browsers (last 2 versions of Chrome, Firefox, Safari, Edge). Use polyfills if advanced features needed. Test on mobile devices."
+    },
+    {
+      "challenge": "Asset sourcing (gorilla images, sounds)",
+      "mitigation": "Use royalty-free resources (Unsplash, Pexels for images; Freesound for audio). Verify licenses. Create custom SVG icons if needed."
+    }
+  ],
+  "testingApproach": {
+    "unitTests": "Core logic (if game mechanics or complex state)",
+    "integrationTests": "Component interactions (if multi-module app)",
+    "e2eTests": "Playwright for user flows (if interactive features)",
+    "manualTesting": "Visual QA for thematic consistency, accessibility checks",
+    "browserTesting": "Chrome, Firefox, Safari, Mobile (if web-based)",
+    "coverageTarget": "70%+ for critical logic, 100% for core features"
+  },
+  "timelineEstimate": {
+    "MVP": "2-4 hours",
+    "fullFeatureSet": "Depends on complexity (TBD after requirements clarification)"
+  },
+  "githubDeploymentReadiness": {
+    "deploymentEnvironment": {
+      "gitHubCLIInstalled": true,
+      "gitHubAuthentication": true,
+      "gitUserConfigured": true
+    },
+    "deploymentStatus": "Ready for GitHub deployment",
+    "gitHubScopeWarning": "Current token missing 'repo' scope on active account. May need `gh auth refresh -h github.com -s repo` for repository creation."
+  },
+  "riskAssessment": [
+    {
+      "risk": "Scope creep (unclear requirements)",
+      "severity": "HIGH",
+      "probability": "HIGH",
+      "mitigation": "Define MVP boundaries, iterate"
+    },
+    {
+      "risk": "Browser CORS issues (if ES6 modules)",
+      "severity": "HIGH",
+      "probability": "MEDIUM",
+      "mitigation": "Include dev server from start"
+    },
+    {
+      "risk": "Asset licensing issues",
+      "severity": "MEDIUM",
+      "probability": "MEDIUM",
+      "mitigation": "Verify licenses, use royalty-free"
+    },
+    {
+      "risk": "Mobile responsiveness",
+      "severity": "MEDIUM",
+      "probability": "MEDIUM",
+      "mitigation": "Mobile-first CSS, test on devices"
+    },
+    {
+      "risk": "Performance (if graphics-heavy)",
+      "severity": "MEDIUM",
+      "probability": "LOW",
+      "mitigation": "Optimize assets, lazy loading"
+    }
+  ],
+  "nextSteps": [
+    "Explicit feature list: What exactly should this gorilla-themed project do?",
+    "Platform confirmation: Browser? Desktop? Mobile?",
+    "Interaction model: Click-based? Keyboard? Touch? Game controls?",
+    "Data requirements: Does it store user data? Scores? Preferences?",
+    "Visual complexity: Simple animations? Complex graphics? 3D?"
+  ],
+  "recommendedPatterns": [
+    "cors-es6-modules: Auto-apply if browser app with modules",
+    "browser-es6-modules-risk-detection: Flag CORS risk in architecture",
+    "GitHub Pages deployment: If static site, configure GH Pages from start"
+  ],
+  "assetsAndResources": {
+    "potentialOpenSourceResources": [
+      "Gorilla illustrations: Unsplash, Pexels (royalty-free)",
+      "Jungle sounds: Freesound.org (CC licenses)",
+      "Icon packs: Font Awesome (gorilla icon available?), Noun Project",
+      "Color palettes: Coolors.co (earth tones: #8B4513, #556B2F, #2F4F4F)"
+    ],
+    "inspiration": [
+      "Gorilla Tag (VR game aesthetic)",
+      "Donkey Kong (classic gorilla platformer)",
+      "WWF Gorilla conservation pages (educational content)"
+    ]
+  },
+  "confidenceLevel": "MEDIUM (requires requirements clarification)",
+  "recommendedAction": "Architect phase should present options OR request explicit feature definition",
+  "estimatedContextUsage": "~5KB (well within budget)",
+  "reportGenerated": "2025-11-23T19:55:05Z",
+  "scoutAgent": "Context Foundry Scout v1.0"
+}

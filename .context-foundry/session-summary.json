@@ -1,0 +1,41 @@
+{
+  "build_start": "2025-11-23T13:56:40.081672",
+  "context_metrics": {
+    "max_context_window": 200000,
+    "model": "claude-sonnet-4",
+    "by_phase": {
+      "phase_scout": {
+        "tokens_used": 2743,
+        "percentage": 1.37,
+        "zone": "smart",
+        "budget_allocated": 14000,
+        "over_budget": false,
+        "duration_seconds": 143.49,
+        "exit_code": 0,
+        "timestamp": "2025-11-23T13:56:40.081695"
+      },
+      "phase_architect": {
+        "tokens_used": 10591,
+        "percentage": 5.3,
+        "zone": "smart",
+        "budget_allocated": 14000,
+        "over_budget": false,
+        "duration_seconds": 210.39,
+        "exit_code": 0,
+        "timestamp": "2025-11-23T14:00:46.508225"
+      }
+    }
+  },
+  "phases": {
+    "phase_scout": {
+      "status": "completed",
+      "duration_seconds": 143.49,
+      "timestamp": "2025-11-23T13:56:40.081699"
+    },
+    "phase_architect": {
+      "status": "completed",
+      "duration_seconds": 210.39,
+      "timestamp": "2025-11-23T14:00:46.508233"
+    }
+  }
+}
